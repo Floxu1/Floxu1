@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 332" width="720" height="332" font-family="system-ui, Segoe UI, sans-serif">
-<title>1,528 stars, 170 followers, 14 public repos and 231 contributions in the last year</title>
+<title>1,538 stars, 172 followers, 14 public repos and 231 contributions in the last year</title>
 <rect x=".5" y=".5" width="719" height="331" rx="14" fill="#081321" stroke="#28445b"/>
 <path d="M26 107H694 M26 244H694" fill="none" stroke="#243e53"/>
-<text x="28" y="57" fill="#e8f7ff" font-size="39" font-weight="700" text-anchor="start">1,528</text>
+<text x="28" y="57" fill="#e8f7ff" font-size="39" font-weight="700" text-anchor="start">1,538</text>
 <text x="28" y="86" fill="#bdd3e4" font-size="22" font-weight="400" text-anchor="start">Repository stars</text>
-<text x="276" y="57" fill="#e8f7ff" font-size="39" font-weight="700" text-anchor="start">170</text>
+<text x="276" y="57" fill="#e8f7ff" font-size="39" font-weight="700" text-anchor="start">172</text>
 <text x="276" y="86" fill="#bdd3e4" font-size="22" font-weight="400" text-anchor="start">Followers</text>
 <text x="507" y="57" fill="#e8f7ff" font-size="39" font-weight="700" text-anchor="start">14</text>
 <text x="507" y="86" fill="#bdd3e4" font-size="22" font-weight="400" text-anchor="start">Public repos</text>
@@ -70,11 +70,11 @@
 <text x="529" y="230" fill="#bdd3e4" font-size="17" font-weight="400" text-anchor="start">Sep</text>
 <text x="654" y="230" fill="#bdd3e4" font-size="17" font-weight="400" text-anchor="start">Nov</text>
 <text x="28" y="274" fill="#e8f7ff" font-size="21" font-weight="600" text-anchor="start">Languages by bytes</text>
-<text x="692" y="274" fill="#a0b6cc" font-size="18" font-weight="400" text-anchor="end">2026-12-09</text>
-<rect x="28.00" y="284" width="316.44" height="5" fill="#73f0e6"/>
-<rect x="344.44" y="284" width="127.65" height="5" fill="#84a7ff"/>
-<rect x="472.09" y="284" width="105.13" height="5" fill="#a6bdf1"/>
-<rect x="577.23" y="284" width="114.77" height="5" fill="#a0b6cc"/>
+<text x="692" y="274" fill="#a0b6cc" font-size="18" font-weight="400" text-anchor="end">2026-12-10</text>
+<rect x="28.00" y="284" width="315.50" height="5" fill="#73f0e6"/>
+<rect x="343.50" y="284" width="127.12" height="5" fill="#84a7ff"/>
+<rect x="470.62" y="284" width="106.62" height="5" fill="#a6bdf1"/>
+<rect x="577.25" y="284" width="114.75" height="5" fill="#a0b6cc"/>
 <text x="28" y="316" fill="#73f0e6" font-size="20" font-weight="400" text-anchor="start">Rust 48%</text>
 <text x="194" y="316" fill="#84a7ff" font-size="20" font-weight="400" text-anchor="start">Kotlin 19%</text>
 <text x="360" y="316" fill="#a6bdf1" font-size="20" font-weight="400" text-anchor="start">Python 16%</text>
