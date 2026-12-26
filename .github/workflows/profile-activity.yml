@@ -3,7 +3,7 @@ name: Refresh profile activity
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 5 * * *'
+    - cron: '23 * * * *'
   push:
     branches: [main]
     paths:
@@ -25,10 +25,7 @@ jobs:
       - name: Render current activity
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          python3 -m venv "$RUNNER_TEMP/profile-venv"
-          "$RUNNER_TEMP/profile-venv/bin/pip" install --disable-pip-version-check 'Pillow==12.3.0'
-          "$RUNNER_TEMP/profile-venv/bin/python" scripts/render_activity.py "$RUNNER_TEMP/activity"
+        run: python3 scripts/render_activity.py "$RUNNER_TEMP/activity"
       - name: Publish to profile-assets
         run: |
           branch=refs/heads/profile-assets
